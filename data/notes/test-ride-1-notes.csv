@@ -7,5 +7,5 @@ start_s,end_s,gear,vibration,uncertain,comment
 230,,3,0,0,none
 250,,4,1,1,maybe slight
 305,,2,1,0,weak
-309,,2,2,0,"full throttle through the rpm range, noticeable"
+313,314,2,2,0,"full throttle through the rpm range, noticeable (noted at 309 s, limited to 2000-2500 rpm using the log)"
 330,338,2,2,0,"light acceleration through the rpm range, very noticeable"
