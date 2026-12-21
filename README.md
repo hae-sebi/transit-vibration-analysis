@@ -14,7 +14,7 @@ The van (2017, 2.0 EcoBlue, 105 PS, about 100,000 km) vibrates noticeably when a
 ## Status
 
 - [x] Load and clean the first test ride log
-- [ ] Check the real sampling rate
+- [x] Check the real sampling rate
 - [ ] Plot the ride together with the vibration notes
 - [ ] Detect the gear from engine speed and vehicle speed
 - [ ] Compare the gears at similar engine speed and load
